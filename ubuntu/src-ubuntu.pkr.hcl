@@ -55,7 +55,7 @@ variable "co_plugin_args" {
     "co_researchdrive"     = false,
     "co_irods"             = false,
     "owner_id"             = "mocked_id",
-    "co_user_api_endpoint" = "github.com",
+    "co_user_api_endpoint" = "mocked_url",
     "co_token"             = "mocked_token",
     "co_name"              = "test_co",
     "co_id"                = "testimage",
